@@ -1,0 +1,21 @@
+db.students.insertMany([
+  {_id: 1, name: 'Michelle Jacintha', Grade: 7, Hobbies: 'Internet Surfing' },
+  {_id: 2, name: 'Mabel Mathews', Grade: 8, Hobbies: 'Baseball' },
+]);
+
+db.students.find(); 
+
+
+
+db.mycols.insertMany([
+  {
+   title: 'MongoDB Overview',
+   Description: 'MangoDB is NoSQL Database',
+   By: 'CGPIT',
+   url: 'www.cgpitbardoli.edu',
+   tags: ['mongodb', 'database', 'NoSQL'],
+   likes: 100
+  },
+]);
+
+db.mycols.find();
