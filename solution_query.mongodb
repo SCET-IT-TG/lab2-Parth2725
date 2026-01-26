@@ -1,0 +1,54 @@
+// Switch to the companyDB database
+use('companyDB');
+
+// Drop the employees collection if it exists (for clean setup)
+db.employees.drop();
+
+// Insert employee documents that satisfy all exercise requirements
+db.employees.insertMany([
+  // Document 1: For Exercise 2 (IT department), Exercise 4 (salary < 30k), Exercise 5 (age <= 25)
+  {
+    name: "Amit",
+    department: "IT",
+    salary: 28000,
+    age: 24
+  },
+  // Document 2: For Exercise 2 (Rahul), Exercise 6 (salary 40k-80k), Exercise 5 (age >= 30)
+  {
+    name: "Rahul",
+    department: "HR",
+    salary: 55000,
+    age: 32
+  },
+  // Document 3: For Exercise 3 (Sales department), Exercise 4 (salary > 50k), Exercise 5 (age >= 30)
+  {
+    name: "Priya",
+    department: "Sales",
+    salary: 75000,
+    age: 35
+  },
+  // Document 4: For Exercise 6 (salary 40k-80k), Exercise 5 (age <= 25)
+  {
+    name: "Sneha",
+    department: "IT",
+    salary: 45000,
+    age: 25
+  },
+  // Document 5: For Exercise 4 (salary > 50k), Exercise 5 (age >= 30)
+  {
+    name: "Raj",
+    department: "Finance",
+    salary: 65000,
+    age: 40
+  },
+  // Document 6: Additional document for robustness
+  {
+    name: "Neha",
+    department: "IT",
+    salary: 52000,
+    age: 28
+  }
+]);
+
+// Verify the data was inserted correctly
+db.employees.find();
